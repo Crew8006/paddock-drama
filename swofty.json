@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "id": "crew8006.paddock-drama",
+  "name": "Paddock Drama",
+  "version": "1.11.1",
+  "author": "Crew8006",
+  "description": "Paddock news, interviews, contracts and teammate feuds after every race.",
+  "license": "All rights reserved",
+  "icon": "icon-dark.png",
+  "kind": [
+    "native"
+  ],
+  "category": "career",
+  "experimental_features": [
+    "overlay"
+  ],
+  "compat": {
+    "game": "f1_25",
+    "launcher": ">=1.13.24"
+  },
+  "requires": [
+    {
+      "id": "swofty.core",
+      "version": ">=0.2.12"
+    }
+  ],
+  "options": [
+    {
+      "id": "event_frequency",
+      "type": "choice",
+      "label": "Event frequency",
+      "description": "How often random events appear after a race.",
+      "values": [
+        {
+          "value": "off",
+          "label": "Off"
+        },
+        {
+          "value": "rare",
+          "label": "Rare"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "chaotic",
+          "label": "Chaotic"
+        }
+      ],
+      "default": "normal",
+      "binds": "native"
+    },
+    {
+      "id": "enable_news",
+      "type": "toggle",
+      "label": "News mail",
+      "description": "Race reports, big transfers and contract news in your career mail, including stories about other teams.",
+      "default": true,
+      "binds": "native"
+    },
+    {
+      "id": "news_amount",
+      "type": "choice",
+      "label": "News amount",
+      "description": "How many stories about other teams come with each race report.",
+      "values": [
+        {
+          "value": "few",
+          "label": "Few"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "lots",
+          "label": "Lots"
+        }
+      ],
+      "default": "normal",
+      "binds": "native"
+    },
+    {
+      "id": "enable_interviews",
+      "type": "toggle",
+      "label": "Interviews",
+      "description": "Press interviews after races, with choices.",
+      "default": true,
+      "binds": "native"
+    },
+    {
+      "id": "enable_contracts",
+      "type": "toggle",
+      "label": "Contract talks",
+      "description": "Other teams show interest when contracts change.",
+      "default": true,
+      "binds": "native"
+    },
+    {
+      "id": "enable_conflicts",
+      "type": "toggle",
+      "label": "Teammate conflicts",
+      "description": "Teammate tension, team orders rows and reprimands.",
+      "default": true,
+      "binds": "native"
+    },
+    {
+      "id": "rivalry_strength",
+      "type": "slider",
+      "label": "Teammate rivalry",
+      "description": "How much harder your teammate pushes when he wants to beat you. 0 turns it off.",
+      "min": 0,
+      "max": 5,
+      "step": 1,
+      "default": 3,
+      "binds": "native"
+    },
+    {
+      "id": "apply_rewards",
+      "type": "toggle",
+      "label": "Apply rewards (experimental)",
+      "description": "Let interview answers and events really change your renown and sponsor loyalty. Untested on some builds.",
+      "default": false,
+      "binds": "native"
+    },
+    {
+      "id": "rnd_bonus",
+      "type": "toggle",
+      "label": "Interview R&D points",
+      "description": "Each interview answer pays R&D points to your team: best 250, middle 150, weak 50. The answers come in a mixed order.",
+      "default": true,
+      "binds": "native"
+    },
+    {
+      "id": "debug_probe",
+      "type": "toggle",
+      "label": "Debug log",
+      "description": "Write extra diagnostic lines to swofty/loader.log.",
+      "default": false,
+      "binds": "native"
+    }
+  ],
+  "operations": {
+    "native": [
+      {
+        "dll": "native/paddock_drama.dll",
+        "files": [
+          "data/"
+        ]
+      }
+    ]
+  }
+}
